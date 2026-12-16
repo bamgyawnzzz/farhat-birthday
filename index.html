@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Book of Farhat ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;600&display=swap');
+
+:root {
+  --paper: #f5eddf;
+  --cream: #fffaf0;
+  --brown: #654d3c;
+  --pink: #c58f91;
+  --muted: #927965;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #e8dccb;
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.page {
+  max-width: 760px;
+  margin: 25px auto;
+  padding: 18px;
+}
+
+.scrapbook {
+  background: var(--paper);
+  padding: 25px;
+  border: 1px solid #d5c3a9;
+  box-shadow: 0 8px 30px #806b4b22;
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  text-align: center;
+  padding: 55px 10px 40px;
+  border-bottom: 1px dashed #bda58c;
+}
+
+.eyebrow {
+  letter-spacing: 4px;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(42px, 10vw, 68px);
+  margin: 15px 0;
+  line-height: 1.15;
+}
+
+h1 em, h2 em {
+  color: var(--pink);
+}
+
+.subtitle {
+  font-family: 'Caveat', cursive;
+  font-size: 25px;
+  color: var(--muted);
+}
+
+.stamp {
+  display: inline-block;
+  border: 1px solid var(--pink);
+  color: #a76e73;
+  padding: 8px 15px;
+  transform: rotate(-4deg);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 20px;
+}
+
+section {
+  padding: 38px 12px;
+  border-bottom: 1px dashed #bda58c;
+}
+
+.section-label {
+  color: var(--pink);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+  font-size: 31px;
+  margin: 10px 0 25px;
+}
+
+.paper {
+  background: var(--cream);
+  padding: 25px;
+  box-shadow: 2px 4px 12px #806b4b18;
+  line-height: 1.9;
+  font-size: 14px;
+  transform: rotate(-0.5deg);
+}
+
+.signature {
+  font-family: 'Caveat', cursive;
+  font-size: 27px;
+  text-align: right;
+  color: var(--pink);
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.reason {
+  background: #eadbca;
+  padding: 19px 12px;
+  text-align: center;
+  font-family: 'Caveat', cursive;
+  font-size: 21px;
+  transform: rotate(-1deg);
+  min-height: 100px;
+}
+
+.reason:nth-child(even) {
+  transform: rotate(1deg);
+  background: #f1e0df;
+}
+
+.song {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--cream);
+  margin: 10px 0;
+  padding: 14px;
+}
+
+.song-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--pink);
+}
+
+.song a {
+  color: var(--brown);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.song a:hover {
+  color: var(--pink);
+}
+
+.song small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.note-button {
+  display: block;
+  width: 100%;
+  border: 1px dashed #b88d82;
+  background: #f3e3df;
+  padding: 17px;
+  margin: 12px 0;
+  color: var(--brown);
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.note {
+  display: none;
+  background: var(--cream);
+  padding: 18px;
+  margin-top: -5px;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 10px 15px;
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+  color: var(--pink);
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media(max-width: 480px) {
+  .page { padding: 8px; margin: 8px auto; }
+  .scrapbook { padding: 16px; }
+  .paper { padding: 18px; }
+  section { padding: 30px 5px; }
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+<div class="scrapbook">
+
+<header>
+  <div class="eyebrow">A LITTLE BOOK OF MEMORIES</div>
+  <h1>Happy Birthday,<br><em>Farhat ♡</em></h1>
+  <div class="subtitle">For someone who makes life a little sweeter.</div>
+  <div class="stamp">MADE WITH LOVE · ALWAYS</div>
+  <p style="font-family:Caveat;font-size:23px;margin-top:30px">
+    Turn the pages, there's a little surprise for you...
+  </p>
+</header>
+
+<section id="letter">
+  <div class="section-label">01 · A LETTER FOR YOU</div>
+  <h2>Dear Farhat, <em>♡</em></h2>
+
+  <div class="paper">
+    Happy birthday to one of the most special people in my life!
+
+    <br><br>
+
+    Sometimes I wonder how lucky I am to have someone who is not
+    just my cousin, but also my childhood best friend. We've shared
+    so many little moments, memories, conversations and laughs,
+    and somehow they've all become some of my favourite parts
+    of growing up.
+
+    <br><br>
+
+    I don't think I say it enough, but I am genuinely so grateful
+    to have you. Thank you for being part of my childhood,
+    for all the memories we've made, and for being someone
+    I get to call family and friend at the same time.
+
+    <br><br>
+
+    I hope this new chapter brings you beautiful opportunities,
+    peaceful days, genuine happiness and all the things your
+    heart has been quietly wishing for. I hope you never forget
+    how loved and appreciated you are.
+
+    <br><br>
+
+    And please, no matter how old we get, I hope we never lose
+    the little things that make our bond ours. The random laughs,
+    the silly conversations, the memories that only we understand
+    and all the moments we haven't made yet.
+
+    <br><br>
+
+    I wish I could put every memory, every thank you and every
+    little piece of love into this letter. But for now, just know
+    that having you in my life is something I'll always be thankful for.
+
+    <br><br>
+
+    Here's to more birthdays, more memories, more laughter
+    and a lifetime of stories.
+
+    <div class="signature">
+      With all my love,<br>
+      Your favourite cousin ♡
+    </div>
+  </div>
+</section>
+
+<section id="reasons">
+  <div class="section-label">02 · THE LITTLE THINGS</div>
+  <h2>Reasons I love you <em>♡</em></h2>
+
+  <div class="reasons">
+    <div class="reason">You're my childhood person ♡</div>
+    <div class="reason">All our silly memories</div>
+    <div class="reason">The comfort of having you</div>
+    <div class="reason">Your one-of-a-kind personality</div>
+    <div class="reason">The laughs we share</div>
+    <div class="reason">Simply being YOU</div>
+  </div>
+</section>
+
+<section id="playlist">
+  <div class="section-label">03 · OUR LITTLE SOUNDTRACK</div>
+  <h2>Songs for <em>you</em> 🎧</h2>
+
+  <p style="text-align:center;font-size:13px;color:#927965">
+    A few songs to make this little corner feel like us.
+  </p>
+
+  <div class="song">
+    <div class="song-number">01</div>
+    <div>
+      <a href="https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1?si=c15ce407d4054e6c" target="_blank">
+        A little reminder that you'll always have someone looking out for you
+      </a>
+      <small>Every breathe you take</small>
+    </div>
+  </div>
+
+  <div class="song">
+    <div class="song-number">02</div>
+    <div>
+      <a href="https://open.spotify.com/track/1jXfVzMk8cSbvAXMML4Y4f?si=318706a293444c81" target="_blank">
+        A song that reminds me of you
+      </a>
+      <small>I like me better</small>
+    </div>
+  </div>
+
+  <div class="song">
+    <div class="song-number">03</div>
+    <div>
+      <a href="https://open.spotify.com/track/0ct6r3EGTcMLPtrXHDvVjc?si=49a75b62a74c4ed1" target="_blank">
+        For all the memories yet to come
+      </a>
+      <small>The Nights</small>
+    </div>
+  </div>
+</section>
+
+<section id="surprises">
+  <div class="section-label">04 · SOMETHING JUST FOR YOU</div>
+  <h2>Open when you're <em>ready...</em></h2>
+
+  <p style="text-align:center;font-size:13px">
+    Psst... there are little notes hidden here. Tap to open them.
+  </p>
+
+  <button class="note-button" onclick="toggleNote(1)">
+    💌 Open when you need a smile
+  </button>
+  <div class="note" id="note1">
+    Reminder: you're loved, you're appreciated, and you make
+    someone's world a little brighter just by being in it. ♡
+  </div>
+
+  <button class="note-button" onclick="toggleNote(2)">
+    🎀 Open when you miss our childhood
+  </button>
+  <div class="note" id="note2">
+    We may be growing older, but our memories will always
+    have a special little place in my heart. Here's to making
+    a thousand more.
+  </div>
+
+  <button class="note-button" onclick="toggleNote(3)">
+    🌷 Open for a little reminder
+  </button>
+  <div class="note" id="note3">
+    Never settle for less than the happiness, kindness and
+    love you deserve. I'm always cheering for you!
+  </div>
+</section>
+
+<footer>
+  Made for Farhat, with love ♡
+  <br>
+  <span style="font-size:15px">One birthday, a million memories.</span>
+</footer>
+
+</div>
+</div>
+
+<script>
+function toggleNote(number) {
+  const note = document.getElementById("note" + number);
+
+  if (note.style.display === "block") {
+    note.style.display = "none";
+  } else {
+    note.style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
